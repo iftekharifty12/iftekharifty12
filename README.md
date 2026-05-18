@@ -1,25 +1,75 @@
-# 👋 Hello, I'm Iftekhar Ul Islam!
+# 👋 Hi, I'm Iftekhar Ul Islam (Ifty)
 
-Welcome to my GitHub profile! I'm a passionate software developer and tester, always curious about how technology can solve real-world problems and make life easier. A love for continuous learning and creativity drives me.
+💻 **Junior SQA Engineer @ BRAC IT**  
+📍 Dhaka, Bangladesh  
 
-### 🚀 What I Do
-- **Coding**: I work on Python, JavaScript, React, HTML, CSS, Bootstrap.
-- **Building**: Currently working on A student profile management for a university.
-- **Learning**: Always exploring new tech, frameworks, and AI and UI/UX innovations.
+Passionate about **Software Quality Assurance, Web Development, and Continuous Learning**.
 
-### 🌱 What I'm Learning
-Right now, I'm diving into:
-- Bootstrap5, React, Laravel.
+---
 
-### 💡 Side Projects & Hobbies
-I love spending time on:
-- Reading Books
-- Playing Football
-- Playing online games
+## 🚀 About Me
 
-### 📫 How to Reach Me
-Feel free to reach out! I love connecting with like-minded folks.
-- Email: iftekharislam929@gmail.com
-- Facebook: [Iftekhar Ul Islam](https://www.facebook.com/iftekhar.ifty.752/) 
-- LinkedIn: [Iftekhar Ul Islam](https://www.linkedin.com/in/iftekhar-ul-islam-a84b55335/)
-- WhatsApp: +880 18 6030 3303
+Currently working as a **Junior SQA Engineer at BRAC IT**, focusing on:
+
+- Test Case Writing
+- Bug Reporting & Tracking
+- Functional & UI Testing
+- Regression Testing
+- QA Documentation
+
+I also enjoy building web applications and exploring new technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Development
+- Python
+- JavaScript
+- React
+- Laravel
+- HTML5
+- CSS3
+- Bootstrap 5
+
+### 🧪 QA & Tools
+- Manual Testing
+- Postman
+- Jira
+- Git & GitHub
+- Chrome DevTools
+
+---
+
+## 📚 Currently Learning
+
+- Automation Testing
+- API Testing
+- Advanced QA Practices
+
+---
+
+## 🎓 Project
+
+### Student Profile Management System
+University-based profile management system built with React, Bootstrap, and Laravel.
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: iftekharislam929@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/iftekhar-ul-islam-a84b55335/
+- 📘 Facebook: https://www.facebook.com/iftekhar.ifty.752/
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=@iftekharifty12&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+> “Quality is never an accident; it is always the result of intelligent effort.”
