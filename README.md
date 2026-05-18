@@ -67,7 +67,7 @@ University-based profile management system built with React, Bootstrap, and Lara
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iftekharifty12&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=iftekharifty12&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
